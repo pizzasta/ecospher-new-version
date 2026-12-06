@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ecosphere</string>
+    <string name="title_activity_main">Ecosphere</string>
+    <string name="package_name">app.ecosphere.mobile</string>
+    <string name="custom_url_scheme">app.ecosphere.mobile</string>
+</resources>
