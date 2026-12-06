@@ -89,6 +89,21 @@ template is at `public/.well-known/assetlinks.json`:
 The app itself does **not** need this to launch (Capacitor bundles the web assets
 and runs them from `https://localhost` inside the app).
 
+## 5a. Known gap — Google sign-in inside the app
+
+The web Google OAuth flow (`src/lib/googleAuth.ts`) builds its redirect from
+`window.location.origin`, which in the Capacitor shell is `https://localhost` —
+so an external-browser OAuth round-trip can't hand the session back to the
+WebView, and it falls back to the deployed website. **The app is anonymous-first
+and fully usable without signing in**, so this isn't a launch blocker, but
+"Continue with Google" won't complete natively. Options:
+
+- **v1 (simplest):** hide/disable the Google button when
+  `Capacitor.isNativePlatform()` is true — ship anonymous-only on Android.
+- **Full fix:** use `@capacitor/browser` + an app deep-link redirect
+  (e.g. `app.ecosphere.mobile://auth`), add that scheme to the manifest and to
+  Supabase's redirect allowlist, and handle the returning intent to set the session.
+
 ## 6. Known gap — push notifications
 
 The PWA's web-push (`public/sw.js`) does **not** work inside the Capacitor shell.
