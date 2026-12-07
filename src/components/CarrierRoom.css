@@ -226,7 +226,7 @@
 .cr-wave--static i {
   height: 3px !important;
   opacity: 0.35;
-  animation: crStatic 0.25s steps(2) infinite;
+  animation: crStatic 1.2s ease-in-out infinite;
 }
 @keyframes crStatic { 0% { transform: translateY(0); } 50% { transform: translateY(-1px); } 100% { transform: translateY(1px); } }
 

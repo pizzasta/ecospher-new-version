@@ -27,7 +27,7 @@
     transparent 0 8px,
     rgba(255, 255, 255, 0.018) 8px 9px
   );
-  animation: ecoStaticFall 0.5s steps(3) infinite;
+  animation: ecoStaticFall 1.4s linear infinite;
 }
 
 .eco-weather--static-rain .eco-weather-layer-b {
