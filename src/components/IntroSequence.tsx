@@ -413,7 +413,7 @@ export default function IntroSequence({ onComplete, onSkip }: IntroSequenceProps
       <div className="boot-static-field" aria-hidden="true" />
       <div className="boot-fog-field" aria-hidden="true" />
 
-      <section className="claim-signal-screen boot-sequence-screen" aria-label="Ecosphere boot sequence">
+      <section className="claim-signal-screen boot-sequence-screen" aria-label="Hauntawana boot sequence">
         <button className="boot-audio-toggle" type="button" onClick={enableSoundscape}>
           {soundEnabled ? 'ambient signal on' : 'enable soundscape'}
         </button>
@@ -458,7 +458,7 @@ export default function IntroSequence({ onComplete, onSkip }: IntroSequenceProps
               animate={prefersReducedMotion ? { opacity: 1 } : { opacity: 1, y: 0 }}
               exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, filter: 'blur(16px)' }}
               transition={prefersReducedMotion ? reducedMotionTransition : { duration: 1.2 }}>
-              <span>ECOSPHERE BOOT // NOCTURNE BAND</span>
+              <span>HAUNTAWANA BOOT // NOCTURNE BAND</span>
               <h1>the network is waking up.</h1>
               <div className="boot-lines">
                 <TypewriterText fadeOut={!prefersReducedMotion} instant={prefersReducedMotion} lines={bootSequenceLines} linePauseMs={520} speedMs={32} />
