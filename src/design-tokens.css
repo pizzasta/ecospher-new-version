@@ -6,11 +6,12 @@
 
 :root {
   /* ─── Core palette ─────────────────────────────────────────────────────── */
-  --eco-black:        #050708;
-  --eco-deep-purple:  #0f061f;
+  --eco-black:        #050308;
+  --eco-deep-purple:  #0c0518;
   --eco-cyan:         #67e8f9;
-  --eco-magenta:      #f472b6;
-  --eco-violet:       #a78bfa;
+  --eco-hot:          #ff2d78;   /* signature hot pink — the Hauntawana glow */
+  --eco-magenta:      #ff3d8a;
+  --eco-violet:       #c084fc;
   --eco-amber:        #fb923c;
   --eco-text:         #f8fafc;
   --eco-muted:        #e9d5ff;
@@ -21,7 +22,8 @@
 
   /* ─── Glow presets ─────────────────────────────────────────────────────── */
   --eco-glow-cyan:    0 0 38px rgba(34, 211, 238, 0.14);
-  --eco-glow-magenta: 0 0 38px rgba(244, 114, 182, 0.14);
+  --eco-glow-magenta: 0 0 40px rgba(255, 45, 120, 0.18);
+  --eco-glow-hot:     0 0 36px rgba(255, 45, 120, 0.22);
   --eco-glow-warm:    0 0 44px rgba(251, 146, 60, 0.12);
 
   /* ─── Border radius ────────────────────────────────────────────────────── */
@@ -32,4 +34,17 @@
   --eco-motion-fast:   180ms ease;
   --eco-motion-normal: 220ms ease;
   --eco-motion-slow:   520ms ease;
+}
+
+/* ─── Accessibility: calm all motion for anyone who asks the OS to reduce it ──
+   Neutralizes every decorative animation app-wide — no flicker, static, jitter
+   or flashing — so photosensitive and motion-sensitive viewers get a still,
+   readable experience. Transitions still settle instantly to their end state. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
 }

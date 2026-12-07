@@ -75,7 +75,7 @@
   background-size: 220px 220px;
   opacity: 0.05;
   mix-blend-mode: screen;
-  animation: sliStaticShift 0.4s steps(3) infinite;
+  animation: sliStaticShift 1.2s ease-in-out infinite;
 }
 .sli-shell.is-started .sli-static { opacity: 0.09; }
 @keyframes sliStaticShift {
