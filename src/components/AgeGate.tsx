@@ -26,7 +26,7 @@ export default function AgeGate({ onConfirm }: { onConfirm: () => void }) {
         <div className="agegate-card">
           <div className="agegate-glyph" aria-hidden="true">◌</div>
           <h1>come back when you're older.</h1>
-          <p>ecosphere is an 18+ space. take care of yourself out there.</p>
+          <p>hauntawana is an 18+ space. take care of yourself out there.</p>
           <button type="button" className="agegate-no" onClick={() => setDeclined(false)}>go back</button>
         </div>
       </div>
@@ -38,7 +38,7 @@ export default function AgeGate({ onConfirm }: { onConfirm: () => void }) {
       <div className="agegate-bg" aria-hidden="true"><span /><span /><span /></div>
       <div className="agegate-card">
         <div className="agegate-glyph" aria-hidden="true">◉</div>
-        <span className="agegate-kicker">ECOSPHERE</span>
+        <span className="agegate-kicker">HAUNTAWANA</span>
         <h1>are you 18 or older?</h1>
         <p>a late-night, anonymous, audio space for adults. you'll hear and share real voices. by entering you confirm you're 18 or older.</p>
         <div className="agegate-actions">

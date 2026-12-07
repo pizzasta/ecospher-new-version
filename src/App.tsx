@@ -1137,7 +1137,7 @@ function HomeScreen({ onNavigate }: { onNavigate?: (next: Screen) => void }) {
     <div className="screen home-screen" style={{ '--eco-glow': (ecosystemState.resonanceLevel / 100).toFixed(3) } as CSSProperties}>
       <div className="obs-grid" aria-hidden="true" />
       <div className="obs-sweep" aria-hidden="true" />
-      <div className="home-kicker">ECOSPHERE // NIGHT NETWORK</div>
+      <div className="home-kicker">HAUNTAWANA // NIGHT NETWORK</div>
       <h1 className="home-title">
         <span className="title-glow-pink">Signal</span>{' '}
         <span className="title-glow-cyan">Command</span>
@@ -4768,7 +4768,7 @@ export function SettingsScreen() {
   return (
     <div className="screen settings-screen">
       <div className="screen-header">
-        <div className="screen-kicker">ECOSPHERE // SYSTEM</div>
+        <div className="screen-kicker">HAUNTAWANA // SYSTEM</div>
         <h2 className="screen-title">{tr('settings.title')}</h2>
         <p className="screen-sub">{tr('settings.subtitle')}</p>
       </div>
@@ -5155,7 +5155,7 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    document.title = `Ecosphere · ${SCREEN_TITLES[screen]}`
+    document.title = `Hauntawana · ${SCREEN_TITLES[screen]}`
   }, [screen])
 
   // cinematic audio: fire once after the first user gesture unlocks AudioContext

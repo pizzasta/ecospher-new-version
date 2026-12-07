@@ -625,7 +625,7 @@ function FirstSignalRitualStep({ onComplete }: { onComplete: () => void }) {
           )}
           {phase === 'echo' && (
             <button type="button" className="identity-enter-button" onClick={onComplete}>
-              ENTER THE ECOSPHERE
+              ENTER HAUNTAWANA
             </button>
           )}
         </div>

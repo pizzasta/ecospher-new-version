@@ -31,7 +31,7 @@ export default function EcosphereLandingScreen({ onEnterComplete }: EcosphereLan
   return (
     <motion.section
       animate={isEntering ? { filter: 'blur(18px)', opacity: 0, scale: 1.035 } : { filter: 'blur(0px)', opacity: 1, scale: 1 }}
-      aria-label="Ecosphere landing screen"
+      aria-label="Hauntawana landing screen"
       className={`ecosphere-landing ${isEntering ? 'is-entering' : ''}`}
       ref={parallaxRef}
       exit={{ filter: 'blur(18px)', opacity: 0, scale: 1.035 }}
@@ -80,7 +80,7 @@ export default function EcosphereLandingScreen({ onEnterComplete }: EcosphereLan
           <i />
           <b />
         </div>
-        <h1>ECOSPHERE</h1>
+        <h1>HAUNTAWANA</h1>
         <p className="ecosphere-landing__subtitle">anonymous signals drifting tonight.</p>
 
         <div className="ecosphere-landing__explainer">
